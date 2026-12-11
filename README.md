@@ -18,7 +18,7 @@ Free to start. Bring your own sources.
 </div>
 
 > [!IMPORTANT]
-> **Watchario does not host, store, supply, index or stream any video content.** Playback uses streaming sources you configure yourself: Stremio-protocol addons and, if you choose, your own debrid account. Watchario ships none of them, and a paid plan unlocks app features, not content.
+> **Watchario does not host, store, supply, index or stream any video content.** Playback uses sources you configure yourself (Stremio-protocol addons). Watchario ships none of them, and a paid plan unlocks app features, not content.
 
 <p align="center">
   <img src="assets/screenshots/dashboard.jpg" alt="The Watchario dashboard with anime, movies and series side by side" width="100%">
@@ -45,7 +45,6 @@ A built-in player that takes care of the little things, in your browser and in t
 
 ## Your sources. One simple setup.
 
-- **One-click debrid setup.** Connect TorBox, Real-Debrid, AllDebrid, Premiumize, Debrid-Link, EasyDebrid or Offcloud (several just by approving a code) and Watchario installs and configures the source addons for you. The debrid service itself is a separate subscription.
 - **Every addon, under your control.** Install any Stremio-protocol addon, drag to reorder, and switch each part on or off: catalogues, details, search, streams and subtitles.
 - **Import from Stremio.** Sign in to Stremio from your own device and bring your addons across. Your Stremio password is never sent to Watchario.
 - **Stream filtering** *(Tier 1)*. A shorter source list, shaped around what you want to watch.
@@ -162,19 +161,7 @@ Yes. The Basic plan is free forever and needs no card. It covers watching with y
 <details>
 <summary><strong>Does Watchario host or stream any content?</strong></summary>
 
-No. Watchario hosts nothing; it plays sources you configure yourself. Playback comes from Stremio-protocol addons and debrid accounts that you add. Watchario ships none of them.
-</details>
-
-<details>
-<summary><strong>Do I need a debrid account?</strong></summary>
-
-Watchario itself doesn't require one. Whether you need one depends on the Stremio-protocol addons you add. Watchario neither sells nor includes either.
-</details>
-
-<details>
-<summary><strong>Do I need to set up addons myself?</strong></summary>
-
-No. Connect your debrid account and Watchario installs and configures the source addons for you. You can still add any Stremio-protocol addon by hand.
+No. Watchario hosts nothing; it plays sources you configure yourself, from Stremio-protocol addons you add. Watchario ships none of them.
 </details>
 
 <details>

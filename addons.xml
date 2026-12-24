@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="service.watchario.scrobbler" name="Watchario Scrobbler" version="1.0.1" provider-name="Watchario">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="default.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Reports what you watch to your Watchario profiles</summary>
+    <summary lang="el_GR">Στέλνει όσα βλέπεις στα προφίλ σου στο Watchario</summary>
+    <description lang="en_GB">Records the movies and episodes you watch from your Kodi video library in Watchario, in the profile of whoever watched them, and can pass on your movie ratings. Needs a Watchario account; reporting is part of Supporter Plus. Not affiliated with or endorsed by Kodi or the XBMC Foundation.</description>
+    <description lang="el_GR">Καταγράφει στο Watchario τις ταινίες και τα επεισόδια που βλέπεις από τη βιβλιοθήκη βίντεο του Kodi σου, στο προφίλ αυτού που τα είδε, και μπορεί να στέλνει τις βαθμολογίες σου για ταινίες. Χρειάζεται λογαριασμό Watchario· η καταγραφή περιλαμβάνεται στο Supporter Plus. Δεν σχετίζεται με το Kodi ή το XBMC Foundation και δεν υποστηρίζεται από αυτά.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <website>https://watchario.app</website>
+    <source>https://github.com/ttsiligkoudis/watchario-app/tree/kodi-repo</source>
+    <news>v1.0.1 (2026-12-23)
+- The message about a stopped connection names the new place in Watchario.</news>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+  </extension>
+</addon>
+<addon id="repository.watchario" name="Watchario Repository" version="1.0.0" provider-name="Watchario">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0"/>
+  </requires>
+  <extension point="xbmc.addon.repository" name="Watchario Repository">
+    <dir>
+      <info>https://raw.githubusercontent.com/ttsiligkoudis/watchario-app/kodi-repo/addons.xml</info>
+      <checksum verify="sha256">https://raw.githubusercontent.com/ttsiligkoudis/watchario-app/kodi-repo/addons.xml.sha256</checksum>
+      <datadir zip="true">https://raw.githubusercontent.com/ttsiligkoudis/watchario-app/kodi-repo/</datadir>
+      <hashes>sha256</hashes>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Watchario add-ons</summary>
+    <summary lang="el_GR">Πρόσθετα του Watchario</summary>
+    <description lang="en_GB">Installs and updates the Watchario add-ons from the public Watchario repository. Not affiliated with or endorsed by Kodi or the XBMC Foundation.</description>
+    <description lang="el_GR">Εγκαθιστά και ενημερώνει τα πρόσθετα του Watchario από το δημόσιο αποθετήριο του Watchario. Δεν σχετίζεται με το Kodi ή το XBMC Foundation και δεν υποστηρίζεται από αυτά.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-or-later</license>
+    <website>https://watchario.app</website>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+      <news>v1.0.0 (2026-12-20)
+- First release: the Watchario repository.</news>
+  </extension>
+</addon>
+</addons>

@@ -1,30 +1,11 @@
 Copyright (c) 2026 Watchario. All rights reserved.
 
-This repository is the public home for the Watchario product: documentation,
-marketing material, release downloads, and mirrored reference data. The
-Watchario application source code is NOT included here and remains proprietary.
+No permission is granted to use, copy, modify, publish, distribute, or sell
+any part of this repository, the Watchario apps, name, logo, or images without
+written permission from the copyright holder.
 
-Documentation and marketing content
------------------------------------
-The text, images, and other documentation in this repository are provided for
-informational purposes only. You may link to and quote them for the purpose of
-describing or reviewing Watchario. All other rights are reserved; you may not
-republish this content as your own or use the Watchario name, logo, or branding
-to imply endorsement.
-
-Application binaries (e.g. the Android APK)
--------------------------------------------
-Binaries published under this repository's Releases are provided free of charge
-for personal use, "AS IS", without warranty of any kind. They may not be
-repackaged, resold, or redistributed as part of another product.
-
-Reference data (anime/media ID mappings)
------------------------------------------
-The ID-mapping datasets mirrored under this repository's Releases are derived
-from third-party open datasets (including Fribb/anime-lists and the
-manami-project anime-offline-database) plus Watchario's own enrichment overlay.
-The upstream data remains under its original license; please consult those
-projects for terms. Watchario's enrichment additions are provided "AS IS" for
-convenience, with no warranty and no guarantee of accuracy or availability.
-
-For commercial licensing or other inquiries, contact the maintainer.
+The anime ID mapping data in this repository's Releases is not covered by the
+above. It comes from open databases and stays under their license, the Open
+Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Source: https://github.com/cedya77/anime-offline-database, the continuation of
+https://github.com/manami-project/anime-offline-database

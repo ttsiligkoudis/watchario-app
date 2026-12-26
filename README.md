@@ -84,7 +84,7 @@ Browse what is popular, airing now or new this season.<br><br>
 | | |
 |---|---|
 | **In Stremio** | Install the addon from your settings. Your lists show up in Stremio, and what you play there is tracked. [How it works](https://watchario.app/stremio) |
-| **In similar apps** | Nuvio, Debrify, Debrid Stream and other apps that take Stremio addons can use the same address. |
+| **In similar apps** | Nuvio, Debrify, FlowVid, Debrid Stream and other apps that take Stremio addons can use the same address. |
 | **On your own server** | Paste one address into Plex, Jellyfin or Emby and the anime you finish there is counted. |
 | **On Netflix and others** ⭐ | The [browser extension](https://github.com/ttsiligkoudis/watchario-app/releases/tag/extension-latest) tracks Netflix, Disney+, Max, Prime Video and Apple TV+. |
 | **With friends** ⭐ | Start a watch party: everyone on their own device, all at the same second. |

@@ -178,7 +178,7 @@ Yes. You can delete your account yourself. Supporter Plus can also export the wh
 ## For developers
 
 - **Open data.** We publish the anime ID mappings behind "one title, everywhere", refreshed automatically: [downloads and format](docs/mapping-data.md).
-- **Public API.** Search, metadata, episodes and ID mappings, plus endpoints for your own account: [interactive docs](https://watchario.app/api/docs).
+- **Public API.** Search, title details, episodes, airing times and ID mappings: [interactive docs](https://watchario.app/api/docs).
 
 ---
 
@@ -192,6 +192,7 @@ Yes. You can delete your account yourself. Supporter Plus can also export the wh
 
 <sub>Watchario does not host, store, supply, index or stream any video content. Playback uses streaming sources you configure yourself.<br>
 AniList, MyAnimeList, Kitsu, Trakt, Simkl, MDBList and Stremio are trademarks of their respective owners. Watchario is not affiliated with them.<br>
-Watchario uses Trakt but is not endorsed or certified by Trakt. Made in Kavala, Greece.</sub>
+Watchario uses Trakt but is not endorsed or certified by Trakt. Made in Kavala, Greece.<br>
+© 2026 Watchario. All rights reserved.</sub>
 
 </div>

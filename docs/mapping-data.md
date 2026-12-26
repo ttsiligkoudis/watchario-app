@@ -39,8 +39,9 @@ projects for their formats.
 
 The raw files are mirrors of the upstream open datasets and remain under their
 original licenses — see [Fribb/anime-lists][fribb] and the
-[anime-offline-database][manami]. Watchario's enrichment overlay is provided
-**as-is**, with no warranty and no guarantee of accuracy or availability. See
+[anime-offline-database][manami]. Watchario's enrichment overlay is built from
+them and is under the same Open Database License (ODbL) 1.0. All of it is provided
+**as-is**, with no guarantee of accuracy or availability. See
 [`LICENSE`](../LICENSE).
 
 [rel]: https://github.com/ttsiligkoudis/watchario-app/releases/tag/mapping-data

@@ -191,7 +191,7 @@ Yes. You can delete your account yourself. Supporter Plus can also export the wh
 [watchario.app](https://watchario.app) · [Pricing](https://watchario.app/pricing) · [What's new](https://watchario.app/changelog) · [Contact](https://watchario.app/contact) · [Report a problem](https://github.com/ttsiligkoudis/watchario-app/issues) · [License](LICENSE)
 
 <sub>Watchario does not host, store, supply, index or stream any video content. Playback uses streaming sources you configure yourself.<br>
-AniList, MyAnimeList, Kitsu, Trakt, Simkl, MDBList and Stremio are trademarks of their respective owners. Watchario is not affiliated with them.<br>
+AniList, MyAnimeList, Kitsu, Trakt, Simkl, MDBList, Stremio, Plex, Jellyfin and Emby are trademarks of their respective owners. Watchario is not affiliated with them.<br>
 Watchario uses Trakt but is not endorsed or certified by Trakt. Made in Kavala, Greece.<br>
 © 2026 Watchario. All rights reserved.</sub>
 
